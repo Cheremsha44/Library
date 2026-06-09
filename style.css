@@ -166,10 +166,9 @@ body {
     background: #4338ca;
 }
 
-/* ===== Адаптивность ===== */
-
-@media (max-width: 768px) {
-    #library {
-        grid-template-columns: 1fr;
-    }
+footer{
+    background-color: #222;
+    color: #f5f7fb;
+    text-align: center;
+    padding: 0 15px;
 }
