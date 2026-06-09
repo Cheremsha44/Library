@@ -5,8 +5,58 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Library</title>
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="header">
+        <h1>Моя библиотека</h1>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <form method="POST" class="book-form">
+                <h2>Добавление книги</h2>
+
+                <div class="form-group">
+                    <label for="title">Название</label>
+                    <input id="title" name="title" type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Автор</label>
+                    <input id="author" name="author" type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="page">Кол-во страниц</label>
+                    <input id="page" name="page" type="number" required>
+                </div>
+
+                <div class="checkbox-group">
+                    <input id="isread" name="isread" type="checkbox">
+                    <label for="isread">Прочитано</label>
+                </div>
+
+                <button type="submit">Добавить книгу</button>
+            </form>
+        </section>
+
+        <section id="library" class="library-section">
+            <article class="books-column">
+                <h2>Непрочитанные книги</h2>
+                <div id="unread-column"></div>
+            </article>
+
+            <article class="books-column">
+                <h2>Прочитанные книги</h2>
+                <div id="read-column"></div>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>
+            Copyright © 2026 cheremsha44
+        </p>
+    </footer>
 </body>
 </html>
